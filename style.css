@@ -1,0 +1,135 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #f4f8f3;
+}
+
+header {
+    background: #176b3a;
+    color: white;
+    padding: 20px 50px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 25px;
+}
+
+.container {
+    min-height: 85vh;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    padding: 40px;
+    gap: 30px;
+}
+
+.welcome {
+    color: #176b3a;
+    max-width: 450px;
+}
+
+.welcome h1 {
+    font-size: 40px;
+    margin-bottom: 15px;
+}
+
+.login-box {
+    background: white;
+    width: 380px;
+    padding: 35px;
+    border-radius: 15px;
+    box-shadow: 0 5px 20px #00000015;
+    text-align: center;
+}
+
+.login-box h2 {
+    color: #176b3a;
+    margin-bottom: 10px;
+}
+
+.login-box p {
+    color: #777;
+    margin-bottom: 20px;
+}
+
+input {
+    width: 100%;
+    padding: 13px;
+    margin-bottom: 15px;
+    border: 1px solid #ddd;
+    border-radius: 7px;
+}
+
+button {
+    width: 100%;
+    padding: 13px;
+    background: #176b3a;
+    color: white;
+    border: none;
+    border-radius: 7px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #10532c;
+}
+.container {
+    background-image: url('images/login_bg.png');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.welcome {
+    background: rgba(255, 255, 255, 0.85);
+    padding: 30px;
+    border-radius: 15px;
+}
+
+.welcome h1 {
+    color: #176b3a;
+}
+
+.login-box {
+    background: rgba(255, 255, 255, 0.95);
+    width: 380px;
+    padding: 35px;
+    border-radius: 15px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.2);
+}
+
+.login-box input:focus {
+    outline: 2px solid #176b3a;
+}
+
+.login-box button {
+    font-size: 16px;
+    font-weight: bold;
+    margin-top: 10px;
+}
+
+.password-box {
+    display: flex;
+    gap: 8px;
+}
+
+.password-box input {
+    flex: 1;
+}
+
+.password-box button {
+    width: auto;
+    margin-bottom: 15px;
+    padding: 0 12px;
+}
